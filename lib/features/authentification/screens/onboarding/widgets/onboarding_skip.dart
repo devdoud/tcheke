@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+import 'package:tcheke/features/authentification/controllers/onboarding/onboarding_controller.dart';
+import 'package:tcheke/utils/constants/sizes.dart';
+import 'package:tcheke/utils/device/device_utility.dart';
+
+class OnBoardingSkip extends StatelessWidget {
+  const OnBoardingSkip({
+    super.key,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Positioned(
+      top: CDeviceUtils.getAppBarHeight(),
+      right: CSizes.defaultPadding,
+      child: TextButton(onPressed: () => OnBoardingController.instance.skipPage(), child: const Text("Skip")),
+    );
+  }
+}

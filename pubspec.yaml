@@ -1,0 +1,92 @@
+name: tcheke
+description: "A new Flutter project."
+
+
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+
+
+
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Utility Packages
+  http: ^1.6.0
+  intl: ^0.20.2
+  logger: ^2.6.2
+  url_launcher: ^6.3.2
+  connectivity_plus: ^7.0.0
+  flutter_native_splash: ^2.4.7
+  smooth_page_indicator: ^1.2.1
+  dotted_line: ^3.2.3
+  carousel_slider: ^5.1.1
+
+  # State Management
+  get: ^4.7.2 
+
+
+  # Icons
+  iconsax: ^0.0.8
+
+
+  
+  
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  
+  
+  
+  
+  
+  flutter_lints: ^5.0.0
+
+
+
+
+
+flutter:
+  #--------- LOCAL ASSSETS -----------#
+  assets:
+    - assets/logos/
+    - assets/icons/
+    - assets/images/banners/
+    - assets/images/products/
+    - assets/images/on_boarding_images/
+
+  #-------- LOCAL FONTS -------------#
+  fonts:
+      - family: DMSans
+        fonts:
+          - asset: assets/fonts/dmsans/bold.ttf
+            weight: 700
+          - asset: assets/fonts/dmsans/regular.ttf
+            weight: 400
+          - asset: assets/fonts/dmsans/medium.ttf
+            weight: 500
+      - family: Montserrat
+        fonts:
+          - asset: assets/fonts/montserrat/light.ttf
+            weight: 300
+          - asset: assets/fonts/montserrat/regular.ttf
+            weight: 400
+          - asset: assets/fonts/montserrat/semibold.ttf
+            weight: 600
+          - asset: assets/fonts/montserrat/bold.ttf
+            weight: 700
+
+
+  uses-material-design: true
